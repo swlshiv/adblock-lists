@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "version": "lists-20261205-8919096-f8397c37",
+  "created": "2026-12-05T10:12:01Z",
+  "commit": "8919096eb7c3d98e0a25c9d865ace5483f61e6de",
+  "assets": {
+    "CONTRACT.md": {
+      "sha256": "24d2ac3a212ee904957cf6c8c794073af2b05afa2b717b15ce590263557d1823",
+      "bytes": 1856
+    },
+    "blockerList1.json.gz": {
+      "sha256": "add1f0836c0a97b3089090ad51f687ecbcf77a3628201a4f5b22ff899c08bd04",
+      "bytes": 2433492
+    },
+    "blockerList2.json.gz": {
+      "sha256": "df722602d26e0ef2b045145f0fb6e006b349616a024283d8e8d95246bce763a4",
+      "bytes": 2504317
+    },
+    "blockerList3.json.gz": {
+      "sha256": "3cbb71e4d8a8f755ee9364ee5d10c675915df9174baf60be5a7581d2a73b38d1",
+      "bytes": 2498967
+    },
+    "blockerList4.json.gz": {
+      "sha256": "7541e4981d9fe863f2833ca0e58d63ac35fcf151e734cd91562cdc89c1fa9c16",
+      "bytes": 2279489
+    },
+    "blockerList5.json.gz": {
+      "sha256": "0cc57ba6b606c10c822d078cc804806a0e9fe822edc34cc651782c53091b2a78",
+      "bytes": 2221704
+    },
+    "blockerList6.json.gz": {
+      "sha256": "e25992944c0694105392924568ed3bb526e5926a3a478e78283c22c3e5f11647",
+      "bytes": 2185188
+    },
+    "blockerList7.json.gz": {
+      "sha256": "78750b823f107d9076bdbd055bd44753684b173a2ba68eced53c8c15ce7f6d28",
+      "bytes": 2233588
+    },
+    "blockerList8.json.gz": {
+      "sha256": "3ba9ee292d2dad20e2ad0ae1eeb63de1c0c39954a6666c8510c491d20ca2fba4",
+      "bytes": 2149316
+    },
+    "chromeSlice1.json.gz": {
+      "sha256": "7e4b6ee0b27ec01c0a4254737673c85bd2555998fc5591021d949406fd63dfa3",
+      "bytes": 804960
+    },
+    "chromeSlice10.json.gz": {
+      "sha256": "a13cdc2e20866c5122eeee9ab42198bb8e8bf71b31bd7b7dda13b67d5f71b849",
+      "bytes": 398539
+    },
+    "chromeSlice2.json.gz": {
+      "sha256": "0016d5d931f8036f7ab78e51da128d05daf163bf7f451b0960aa298271edb4fc",
+      "bytes": 508441
+    },
+    "chromeSlice3.json.gz": {
+      "sha256": "278c140f41d8474be4085a2a2b7da32fedd585c9001cb064eebc6dba26647a59",
+      "bytes": 381501
+    },
+    "chromeSlice4.json.gz": {
+      "sha256": "725574a993475e3d3de0efc35a83ad80ed0526e82e9b5ed2b349b7d5c73822b4",
+      "bytes": 688530
+    },
+    "chromeSlice5.json.gz": {
+      "sha256": "9755a34dff051fc9b7d1d76bc1804eeb83791d59231911bca942182762c18e36",
+      "bytes": 675880
+    },
+    "chromeSlice6.json.gz": {
+      "sha256": "095f95bc6dcec4373a0fea992ec6a4102230ca1c95c08b015d67668bb912144d",
+      "bytes": 379496
+    },
+    "chromeSlice7.json.gz": {
+      "sha256": "1279322ff904d1e94691730e477178dca42422bb5c5a6756dfb62c04baa49161",
+      "bytes": 413339
+    },
+    "chromeSlice8.json.gz": {
+      "sha256": "6c9f051edbf2de41f4b496598c52564352b0904fcbaca20c23791c313ca79bef",
+      "bytes": 433630
+    },
+    "chromeSlice9.json.gz": {
+      "sha256": "f80d9bf4cde055ced030a697e00607396459ee0f7e66191743eb424dbac5a0fb",
+      "bytes": 422179
+    },
+    "early-sites.json": {
+      "sha256": "aa13d08482476274a3ea374f79a7135ecff39404b86e012a99bf8af23fd9a9b8",
+      "bytes": 31
+    },
+    "strict.js": {
+      "sha256": "192e42ff44e454c2ab9ad26909fc95eaf14a7013c24add29dfa65c0e1c757c4d",
+      "bytes": 906
+    }
+  },
+  "sources": {
+    "pinned": {
+      "SafariConverterLib": {
+        "tag": "v4.3.0",
+        "commit": "7a2e93f0afa70479cc59985f332025236c3f0c39"
+      },
+      "uBlockOrigin/uAssets": "262855a7f7af68f3e63d25c7fe2a80d0d4bd112d",
+      "brave/adblock-lists": "a190fe07fe27b697dc796d54a54b58dfd75e7b1c"
+    },
+    "live": "AdGuard filters 101, 2, 11, 19, 20, 21, 208 are live feeds, not pinned"
+  }
+}
